@@ -1,10 +1,14 @@
 package com.mycompany.app;
 
 /**
- * Hello world!
+ * Main application entry point.
  */
 public class App {
+    /**
+ * Main application entry point.
+    */
     public static void main(String[] args) {
-        System.out.println("Hello Maven!");
+        System.out.println("Hello Factorizer!");
+        Factorizer.getInstance().run(args);
     }
 }
